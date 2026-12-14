@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="322" viewBox="0 0 1000 322">
+<rect x="1" y="1" width="998" height="320" rx="5" fill="#f8fafc" stroke="#cbd5e1"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#172b40"><text x="25" y="31" font-size="13" font-weight="bold" letter-spacing="1.2">LOGICAL NETWORK / AS218871</text><text x="975" y="31" font-size="12" text-anchor="end" fill="#64748b">REFERENCE VIEW</text></g>
+<g fill="none" stroke="#b9c5d0" stroke-width="1"><path d="M25 45H975"/><rect x="25" y="121" width="950" height="170" stroke-dasharray="5 4"/></g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#64748b" font-size="11"><text x="39" y="140" letter-spacing="1">YATS INFRASTRUCTURE</text></g>
+<g stroke="#405d77" stroke-width="1.6" fill="none"><path d="M187 96V164M500 96V164"/><path d="M35 250H965" stroke="#aab8c5" stroke-dasharray="3 4"/></g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<g fill="#fff" stroke="#8d9fb0"><rect x="72" y="61" width="230" height="35"/><rect x="385" y="61" width="230" height="35"/><rect x="72" y="164" width="230" height="70"/><rect x="385" y="164" width="230" height="70"/><rect x="698" y="164" width="230" height="70"/></g>
+<g fill="#172b40" font-size="14"><text x="187" y="83">Vultr upstream</text><text x="500" y="83">HostHatch upstream</text></g>
+<g fill="#536a80" font-size="11"><text x="219" y="114">eBGP</text><text x="532" y="114">eBGP</text></g>
+<g fill="#172b40" font-size="19" font-weight="bold"><text x="187" y="191">London</text><text x="500" y="191">Tokyo</text><text x="813" y="191">Osaka</text></g>
+<g fill="#536a80" font-size="13"><text x="187" y="215">BGP edge</text><text x="500" y="215">BGP edge</text><text x="813" y="215">Compute nodes · OCI</text></g>
+<text x="500" y="274" font-size="12" fill="#536a80">IPv6 /44 address space · experimental infrastructure</text></g>
+</svg>
